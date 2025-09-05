@@ -1,0 +1,54 @@
+/* Reset básico */
+* {
+    margin: 0;
+        padding: 0;
+            box-sizing: border-box;
+                font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+                }
+
+                body {
+                    background-color: #1e1e1e;
+                        color: #fff;
+                            display: flex;
+                                justify-content: center;
+                                    align-items: center;
+                                        height: 100vh;
+                                        }
+
+                                        .container {
+                                            text-align: center;
+                                            }
+
+                                            h1 {
+                                                margin-bottom: 20px;
+                                                    font-size: 2rem;
+                                                    }
+
+                                                    /* Display do cronômetro */
+                                                    .display {
+                                                        margin-bottom: 20px;
+                                                        }
+
+                                                        .timer {
+                                                            font-size: 6rem; /* Números grandes */
+                                                                font-weight: bold;
+                                                                    color: red;      /* Vermelho */
+                                                                    }
+
+                                                                    /* Botões */
+                                                                    .buttons button {
+                                                                        background-color: #333;
+                                                                            color: #fff;
+                                                                                border: none;
+                                                                                    padding: 15px 30px;
+                                                                                        margin: 5px;
+                                                                                            font-size: 1.2rem;
+                                                                                                border-radius: 10px;
+                                                                                                    cursor: pointer;
+                                                                                                        transition: all 0.2s ease;
+                                                                                                        }
+
+                                                                                                        .buttons button:hover {
+                                                                                                            background-color: red;
+                                                                                                                color: #fff;
+                                                                                                                }
